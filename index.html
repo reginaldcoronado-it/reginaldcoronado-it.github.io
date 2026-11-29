@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reginald G. Coronado | IT Service Desk & Incident Management</title>
+  <style>
+    :root {
+      --primary: #0f172a;
+      --accent: #2563eb;
+      --text: #334155;
+      --muted: #64748b;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1rem;
+    }
+    .container {
+      max-width: 850px;
+      margin: 0 auto;
+      background: var(--card);
+      padding: 2.5rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+      border: 1px solid var(--border);
+    }
+    header {
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 1.5rem;
+      margin-bottom: 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    h1 { color: var(--primary); font-size: 2rem; letter-spacing: -0.5px; }
+    .subtitle { color: var(--accent); font-weight: 600; font-size: 1.1rem; margin-top: 0.25rem; }
+    .contact { font-size: 0.9rem; color: var(--muted); margin-top: 0.5rem; }
+    .contact a { color: var(--accent); text-decoration: none; }
+    .contact a:hover { text-decoration: underline; }
+    .btn-print {
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      padding: 0.6rem 1.1rem;
+      border-radius: 6px;
+      font-weight: 600;
+      cursor: pointer;
+      font-size: 0.9rem;
+    }
+    .btn-print:hover { background: #1d4ed8; }
+    section { margin-bottom: 1.75rem; }
+    h2 {
+      color: var(--primary);
+      font-size: 1.15rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.4rem;
+      margin-bottom: 1rem;
+    }
+    .job { margin-bottom: 1.25rem; }
+    .job-header { display: flex; justify-content: space-between; font-weight: 700; color: var(--primary); flex-wrap: wrap; }
+    .job-company { color: var(--accent); font-weight: 600; margin-bottom: 0.4rem; }
+    ul { padding-left: 1.25rem; }
+    li { margin-bottom: 0.35rem; }
+    .skills-grid { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+    .skill-tag {
+      background: #eff6ff;
+      color: #1e40af;
+      padding: 0.35rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      border: 1px solid #bfdbfe;
+    }
+    footer {
+      margin-top: 2rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+    @media print {
+      body { background: #fff; padding: 0; }
+      .container { box-shadow: none; border: none; padding: 0; }
+      .btn-print, footer { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>Reginald G. Coronado</h1>
+        <div class="subtitle">IT Service Desk Analyst | Complex Incident Management &amp; Resolution</div>
+        <div class="contact">
+          Email: <a href="mailto:reginaldcoronado@gmail.com">reginaldcoronado@gmail.com</a> &bull;
+          LinkedIn: <a href="https://www.linkedin.com/in/regcor2726" target="_blank">linkedin.com/in/regcor2726</a>
+        </div>
+      </div>
+      <button class="btn-print" onclick="window.print()">Download / Print PDF</button>
+    </header>
+
+    <section>
+      <h2>Professional Summary</h2>
+      <p>
+        Results-driven IT Support Specialist with extensive experience in remote enterprise support, complex incident management, and end-to-end technical resolution. Proven track record of diagnosing multi-tier hardware, software, and network issues while maintaining strict SLA compliance and clear stakeholder communication.
+      </p>
+    </section>
+
+    <section>
+      <h2>Core Competencies</h2>
+      <div class="skills-grid">
+        <span class="skill-tag">Complex Incident Management</span>
+        <span class="skill-tag">Remote Desktop &amp; Enterprise Support</span>
+        <span class="skill-tag">Root Cause Analysis (RCA)</span>
+        <span class="skill-tag">ITSM &amp; Ticketing Workflows</span>
+        <span class="skill-tag">SLA &amp; Escalation Management</span>
+        <span class="skill-tag">Windows OS &amp; Active Directory</span>
+        <span class="skill-tag">Network &amp; VPN Troubleshooting</span>
+        <span class="skill-tag">Asset &amp; Access Provisioning</span>
+      </div>
+    </section>
+
+    <section>
+      <h2>Professional Experience</h2>
+      <div class="job">
+        <div class="job-header">
+          <span>Service Desk Analyst</span>
+          <span>2026 &ndash; Present</span>
+        </div>
+        <div class="job-company">Unisys</div>
+        <ul>
+          <li>Manage, triage, and resolve high-priority enterprise incidents across global service desk operations.</li>
+          <li>Execute remote diagnostics and first-contact resolution procedures to minimize user downtime.</li>
+          <li>Collaborate across Tier 2/3 engineering teams for seamless incident escalation and root cause documentation.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <span>Helpdesk Technician</span>
+          <span>Prior Experience</span>
+        </div>
+        <div class="job-company">Atos</div>
+        <ul>
+          <li>Provided comprehensive remote technical support for hardware, software, security credentials, and enterprise applications.</li>
+          <li>Tracked incident lifecycles from initial ticket intake through verification and closure within SLA targets.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <span>Technical Support Representative</span>
+          <span>Prior Experience</span>
+        </div>
+        <div class="job-company">Concentrix</div>
+        <ul>
+          <li>Delivered structured troubleshooting and customer-focused technical resolution in fast-paced support environments.</li>
+        </ul>
+      </div>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 Reginald G. Coronado</span>
+      <span>Creative &amp; Video Editing Portfolio: <a href="https://reginaldcoronado22.github.io" target="_blank">reginaldcoronado22.github.io</a></span>
+    </footer>
+  </div>
+</body>
+</html>
