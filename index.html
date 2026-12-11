@@ -3,370 +3,364 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Reginald G. Coronado | IT Service Desk Analyst &amp; Network Operations Specialist</title>
+  <meta name="description" content="Reginald G. Coronado - IT Service Desk Analyst, L2 Technical Support, and Network Operations Engineer (2011-2026) with formal programming, web design, database, and CCNA training since 1999, plus 20 years of enterprise operations and leadership experience." />
   <link rel="canonical" href="https://reginaldcoronado-it.github.io/" />
+  <title>Reginald G. Coronado | IT Service Desk, Network Operations &amp; Portfolio (v2.3.1)</title>
   <style>
     :root {
+      --primary: #0f172a;
+      --accent: #2563eb;
+      --text: #334155;
+      --muted: #64748b;
       --bg: #f8fafc;
-      --surface: #ffffff;
-      --text: #0f172a;
-      --muted: #475569;
-      --accent: #1d4ed8;
-      --accent-soft: #eff6ff;
+      --card: #ffffff;
       --border: #e2e8f0;
     }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
+    * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
-      background-color: var(--bg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
       color: var(--text);
       line-height: 1.6;
-      padding: 28px 16px 56px;
+      padding: 2rem 1rem;
     }
-
-    .page {
-      max-width: 960px;
+    .container {
+      max-width: 920px;
       margin: 0 auto;
-      background: var(--surface);
+      background: var(--card);
+      padding: 2.5rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.06);
       border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 36px 40px;
-      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05);
     }
-
-    @media (max-width: 640px) {
-      .page {
-        padding: 24px 20px;
-      }
-    }
-
     header {
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 1.5rem;
+      margin-bottom: 1.75rem;
       display: flex;
       justify-content: space-between;
       align-items: flex-start;
       flex-wrap: wrap;
-      gap: 16px;
-      padding-bottom: 22px;
-      border-bottom: 2px solid var(--border);
-      margin-bottom: 26px;
+      gap: 1rem;
     }
-
-    h1 {
-      font-size: 2rem;
-      font-weight: 800;
-      letter-spacing: -0.02em;
-      color: var(--text);
+    h1 { color: var(--primary); font-size: 2rem; letter-spacing: -0.5px; line-height: 1.2; }
+    .subtitle { color: var(--accent); font-weight: 600; font-size: 1.05rem; margin-top: 0.3rem; }
+    .contact { font-size: 0.9rem; color: var(--muted); margin-top: 0.5rem; }
+    .contact a { color: var(--accent); text-decoration: none; }
+    .contact a:hover { text-decoration: underline; }
+    .header-actions { display: flex; gap: 0.5rem; align-items: center; flex-wrap: wrap; }
+    .version-pill {
+      background: #eff6ff;
+      color: #1e40af;
+      border: 1px solid #bfdbfe;
+      padding: 0.45rem 0.75rem;
+      border-radius: 6px;
+      font-size: 0.82rem;
+      font-weight: 700;
     }
-
-    .headline {
-      font-size: 1.02rem;
-      font-weight: 600;
-      color: var(--accent);
-      margin-top: 2px;
-    }
-
-    .contact-bar {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px 16px;
-      margin-top: 10px;
-      font-size: 0.88rem;
-      color: var(--muted);
-    }
-
-    .contact-bar a {
-      color: var(--accent);
-      text-decoration: none;
-      font-weight: 600;
-    }
-
-    .contact-bar a:hover {
-      text-decoration: underline;
-    }
-
-    .header-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 9px 15px;
-      border-radius: 8px;
-      font-size: 0.86rem;
+    .btn-print {
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      padding: 0.6rem 1.1rem;
+      border-radius: 6px;
       font-weight: 600;
       cursor: pointer;
-      text-decoration: none;
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--text);
-      transition: 0.15s ease;
+      font-size: 0.9rem;
+      transition: background 0.15s ease;
     }
-
-    .btn:hover {
-      background: var(--bg);
-    }
-
-    .btn-primary {
-      background: var(--accent);
-      color: #ffffff;
-      border-color: var(--accent);
-    }
-
-    .btn-primary:hover {
-      background: #1e40af;
-    }
-
-    section {
-      margin-bottom: 26px;
-    }
-
+    .btn-print:hover { background: #1d4ed8; }
+    section { margin-bottom: 1.9rem; }
     h2 {
-      font-size: 1.12rem;
-      font-weight: 800;
+      color: var(--primary);
+      font-size: 1.08rem;
       text-transform: uppercase;
-      letter-spacing: 0.04em;
-      color: var(--accent);
+      letter-spacing: 0.5px;
       border-bottom: 1px solid var(--border);
-      padding-bottom: 6px;
-      margin-bottom: 14px;
+      padding-bottom: 0.4rem;
+      margin-bottom: 1rem;
     }
-
-    p {
-      font-size: 0.94rem;
-      color: var(--text);
-    }
-
-    .comp-grid {
+    .value-list {
+      margin-top: 0.75rem;
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 14px;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.5rem 1.25rem;
+      font-size: 0.9rem;
     }
-
-    .comp-card {
-      background: var(--bg);
+    .value-item {
+      padding-left: 0.75rem;
+      border-left: 2px solid #93c5fd;
+    }
+    .competency-group { margin-bottom: 0.85rem; }
+    .competency-label {
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      color: var(--muted);
+      margin-bottom: 0.4rem;
+    }
+    .skills-grid { display: flex; flex-wrap: wrap; gap: 0.42rem; }
+    .skill-tag {
+      background: #eff6ff;
+      color: #1e40af;
+      padding: 0.28rem 0.68rem;
+      border-radius: 999px;
+      font-size: 0.81rem;
+      font-weight: 600;
+      border: 1px solid #bfdbfe;
+    }
+    .ecosystem-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 0.85rem;
+    }
+    .eco-card {
       border: 1px solid var(--border);
       border-radius: 8px;
-      padding: 14px 16px;
-    }
-
-    .comp-card h3 {
-      font-size: 0.9rem;
-      font-weight: 700;
-      margin-bottom: 8px;
-      color: var(--text);
-    }
-
-    .skills-grid {
+      padding: 0.95rem 1rem;
+      background: #f8fafc;
       display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.5rem;
     }
-
-    .skill-tag {
-      background: var(--accent-soft);
-      color: var(--accent);
-      border: 1px solid #bfdbfe;
-      font-size: 0.78rem;
-      font-weight: 600;
-      padding: 3px 9px;
+    .eco-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .eco-title { font-weight: 700; color: var(--primary); font-size: 0.95rem; }
+    .eco-ver {
+      font-size: 0.75rem;
+      font-weight: 700;
+      background: #dbeafe;
+      color: #1e3a8a;
+      padding: 0.15rem 0.5rem;
       border-radius: 999px;
     }
-
-    .job {
-      margin-bottom: 18px;
-      break-inside: avoid;
+    .eco-desc { font-size: 0.84rem; color: var(--muted); line-height: 1.45; }
+    .eco-link {
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--accent);
+      text-decoration: none;
     }
-
+    .eco-link:hover { text-decoration: underline; }
+    .job { margin-bottom: 1.45rem; }
+    .job:last-child { margin-bottom: 0; }
     .job-header {
       display: flex;
       justify-content: space-between;
       align-items: baseline;
-      flex-wrap: wrap;
-      gap: 8px;
       font-weight: 700;
-      font-size: 0.98rem;
+      color: var(--primary);
+      flex-wrap: wrap;
+      gap: 0.5rem;
     }
-
-    .job-dates {
-      font-size: 0.85rem;
-      color: var(--muted);
-      font-weight: 600;
-    }
-
-    .job-company {
-      font-size: 0.88rem;
-      font-weight: 600;
-      color: var(--accent);
-      margin-bottom: 6px;
-    }
-
-    ul {
-      padding-left: 20px;
-      font-size: 0.91rem;
-      color: var(--text);
-    }
-
-    li {
-      margin-bottom: 5px;
-    }
-
+    .job-date { font-size: 0.88rem; color: var(--muted); font-weight: 600; }
+    .job-company { color: var(--accent); font-weight: 600; font-size: 0.93rem; margin-top: 0.15rem; margin-bottom: 0.45rem; }
+    ul { padding-left: 1.25rem; }
+    li { margin-bottom: 0.38rem; font-size: 0.94rem; }
+    li strong { color: var(--primary); }
     .two-col {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 18px;
+      gap: 1.5rem;
     }
-
-    @media (max-width: 680px) {
-      .two-col {
-        grid-template-columns: 1fr;
-      }
-    }
-
-    .eco-card {
-      background: var(--bg);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 14px 16px;
-    }
-
-    .eco-card h3 {
-      font-size: 0.95rem;
+    .col-heading {
+      font-size: 0.82rem;
       font-weight: 700;
-      margin-bottom: 4px;
-    }
-
-    .eco-card p {
-      font-size: 0.85rem;
-      color: var(--muted);
-      margin-bottom: 8px;
-    }
-
-    .eco-card a {
-      font-size: 0.84rem;
-      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
       color: var(--accent);
-      text-decoration: none;
+      margin-bottom: 0.75rem;
     }
-
-    .eco-card a:hover {
-      text-decoration: underline;
+    .edu-item {
+      margin-bottom: 0.95rem;
+      padding-left: 0.75rem;
+      border-left: 2px solid #bfdbfe;
     }
-
+    .edu-item:last-child { margin-bottom: 0; }
+    .edu-title { font-weight: 700; color: var(--primary); font-size: 0.93rem; }
+    .edu-meta { color: var(--muted); font-size: 0.85rem; margin-top: 0.1rem; }
+    .edu-detail { color: var(--text); font-size: 0.83rem; margin-top: 0.25rem; line-height: 1.45; }
+    .badge-inline {
+      display: inline-block;
+      background: #dbeafe;
+      color: #1e3a8a;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 0.1rem 0.45rem;
+      border-radius: 4px;
+      margin-left: 0.35rem;
+      vertical-align: middle;
+    }
     footer {
-      margin-top: 28px;
-      padding-top: 16px;
+      margin-top: 2rem;
+      padding-top: 1rem;
       border-top: 1px solid var(--border);
+      font-size: 0.84rem;
+      color: var(--muted);
       display: flex;
       justify-content: space-between;
-      align-items: center;
       flex-wrap: wrap;
-      gap: 10px;
-      font-size: 0.84rem;
-      color: var(--muted);
+      gap: 0.5rem;
     }
-
-    footer a {
-      color: var(--accent);
-      font-weight: 600;
-      text-decoration: none;
+    footer a { color: var(--accent); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+    @media (max-width: 680px) {
+      .container { padding: 1.5rem; }
+      .two-col, .value-list { grid-template-columns: 1fr; }
     }
-
-    footer a:hover {
-      text-decoration: underline;
-    }
-
     @media print {
-      body {
-        background: #ffffff;
-        padding: 0;
-      }
-      .page {
-        box-shadow: none;
-        border: none;
-        padding: 0;
-        max-width: 100%;
-      }
-      .no-print {
-        display: none !important;
-      }
-      a {
-        color: #0f172a !important;
-        text-decoration: none !important;
-      }
+      body { background: #fff; padding: 0; font-size: 0.89rem; line-height: 1.45; }
+      .container { box-shadow: none; border: none; padding: 0; max-width: 100%; }
+      .btn-print, .version-pill, footer { display: none; }
+      section { margin-bottom: 1.15rem; }
+      .job, .eco-card, .edu-item { break-inside: avoid; }
     }
   </style>
 </head>
 <body>
-  <div class="page">
+  <div class="container">
     <header>
       <div>
         <h1>Reginald G. Coronado</h1>
-        <div class="headline">IT Service Desk Analyst | L2 Technical Support &amp; Network Operations Specialist</div>
-        <div class="contact-bar">
-          <span>Alaminos, Laguna, Philippines</span>
-          <span>&bull;</span>
-          <a href="mailto:reginaldcoronado@gmail.com">reginaldcoronado@gmail.com</a>
-          <span>&bull;</span>
-          <a href="https://www.linkedin.com/in/regcor2726" target="_blank" rel="noopener noreferrer">linkedin.com/in/regcor2726</a>
-          <span>&bull;</span>
-          <a href="https://reginaldcoronado.github.io" target="_blank" rel="noopener noreferrer">reginaldcoronado.github.io</a>
+        <div class="subtitle">IT Service Desk Analyst | L2 Technical Support &amp; Network Operations Engineer</div>
+        <div class="contact">
+          Alaminos, Laguna, Philippines &bull;
+          Email: <a href="mailto:reginaldcoronado@gmail.com">reginaldcoronado@gmail.com</a> &bull;
+          LinkedIn: <a href="https://www.linkedin.com/in/regcor2726" target="_blank" rel="noopener noreferrer">linkedin.com/in/regcor2726</a> &bull;
+          Hub: <a href="https://reginaldcoronado.github.io/" target="_blank" rel="noopener noreferrer">reginaldcoronado.github.io</a>
         </div>
       </div>
-      <div class="header-actions no-print">
-        <a href="https://reginaldcoronado.github.io" target="_blank" rel="noopener noreferrer" class="btn">Portfolio Hub &amp; Studio &nearr;</a>
-        <button type="button" class="btn btn-primary" onclick="window.print()">Download / Print PDF</button>
+      <div class="header-actions">
+        <span class="version-pill">Release v2.3.1</span>
+        <button class="btn-print" onclick="window.print()">Download / Print PDF</button>
       </div>
     </header>
 
     <section>
-      <h2>Professional Summary</h2>
+      <h2>Professional Summary &amp; Core Value Proposition</h2>
       <p>
-        Results-driven IT Service Desk Analyst and Network Operations Specialist with 15+ years of experience (2011&ndash;2026) delivering 24x7x365 Tier 1/Tier 2 enterprise technical support, complex incident management, and telecom circuit engineering. Proven track record of diagnosing multi-tier hardware, software, database, and broadband/VoIP network issues while maintaining strict SLA compliance and clear stakeholder communication. Backed by an earlier 20-year leadership foundation in operations, facility management, business development, and public governance.
+        Results-driven IT Service Desk Analyst and Network Operations Specialist with 15+ years of enterprise IT experience (2011&ndash;2026) delivering 24x7x365 Tier 1/Tier 2 technical support, complex incident management, database/POS recovery, and telecom circuit engineering. Grounded in formal programming, web design, and database training (1999) and backed by an earlier 20-year career foundation (1991&ndash;2013)&mdash;beginning as a self-supporting <strong>working student at the University of the Philippines (UP) Diliman</strong> while excelling in real estate sales, financial markets trading, corporate operations, MIS systems design, facility management, and public governance.
       </p>
+      <div class="value-list">
+        <div class="value-item"><strong>High-Pressure Composure:</strong> Poised, adaptable problem-solver who thrives in strict-SLA, deadline-driven global operations.</div>
+        <div class="value-item"><strong>Cross-Cultural Communication:</strong> Proven track record collaborating with US/global field engineers, vendors, and foreign executives.</div>
+        <div class="value-item"><strong>Systems &amp; Process Builder:</strong> Built custom MIS tracking tools, scripts, and workarounds across enterprise IT and commercial operations.</div>
+        <div class="value-item"><strong>Self-Driven Work Ethic:</strong> Worked full-time through UP Diliman (1991&ndash;1995) and PSBA while leading teams, committees, and commercial divisions.</div>
+      </div>
     </section>
 
     <section>
-      <h2>Core Technical Competencies &amp; Tools</h2>
-      <div class="comp-grid">
-        <div class="comp-card">
-          <h3>Service Desk &amp; ITSM Operations</h3>
-          <div class="skills-grid">
-            <span class="skill-tag">Complex Incident Management</span>
-            <span class="skill-tag">Root Cause Analysis (RCA)</span>
-            <span class="skill-tag">SLA &amp; Escalation Governance</span>
-            <span class="skill-tag">ITSM Ticketing &amp; Bridge Calls</span>
-            <span class="skill-tag">Remote Desktop &amp; Diagnostics</span>
+      <h2>Production Ecosystem &amp; Live Web Apps</h2>
+      <div class="ecosystem-grid">
+        <div class="eco-card">
+          <div>
+            <div class="eco-top">
+              <span class="eco-title">Canonical Portfolio Hub</span>
+              <span class="eco-ver">Live</span>
+            </div>
+            <p class="eco-desc">Unified studio portal, interactive skill assistant, and Studio Active Directory &amp; RBAC showcase.</p>
           </div>
+          <a class="eco-link" href="https://reginaldcoronado.github.io/" target="_blank" rel="noopener noreferrer">reginaldcoronado.github.io &rarr;</a>
         </div>
-        <div class="comp-card">
-          <h3>Enterprise, IAM &amp; POS Systems</h3>
-          <div class="skills-grid">
-            <span class="skill-tag">Windows OS &amp; Active Directory</span>
-            <span class="skill-tag">RBAC &amp; Access Provisioning</span>
-            <span class="skill-tag">POS &amp; eRestaurant Back-Office</span>
-            <span class="skill-tag">SQL / Store Database Repair</span>
-            <span class="skill-tag">Multi-PC Git &amp; Static Web Ops</span>
+
+        <div class="eco-card">
+          <div>
+            <div class="eco-top">
+              <span class="eco-title">Corona Cut Studio</span>
+              <span class="eco-ver">v14.2.0</span>
+            </div>
+            <p class="eco-desc">Zero-dependency browser non-linear editor (NLE), Pomodoro cut timer, and RBAC session logger.</p>
           </div>
+          <a class="eco-link" href="https://reginaldcoronado.github.io/corona-cut.html" target="_blank" rel="noopener noreferrer">Launch Corona Cut v14.2.0 &rarr;</a>
         </div>
-        <div class="comp-card">
-          <h3>Networking, Telecom &amp; Cloud</h3>
-          <div class="skills-grid">
-            <span class="skill-tag">Cisco &amp; Juniper Routing</span>
-            <span class="skill-tag">Ethernet &amp; SONET Provisioning</span>
-            <span class="skill-tag">Tier II WiFi, VoIP &amp; DOCSIS</span>
-            <span class="skill-tag">VPN, DNS &amp; TCP/IP Diagnostics</span>
-            <span class="skill-tag">GitHub Pages &amp; Cloudflare</span>
+
+        <div class="eco-card">
+          <div>
+            <div class="eco-top">
+              <span class="eco-title">Corona Forge</span>
+              <span class="eco-ver">v1.4.3</span>
+            </div>
+            <p class="eco-desc">Standalone creative &amp; utility web suite engineered for fast client-side workflows.</p>
           </div>
+          <a class="eco-link" href="https://reginaldcoronado.github.io/corona-forge/" target="_blank" rel="noopener noreferrer">Launch Corona Forge v1.4.3 &rarr;</a>
+        </div>
+
+        <div class="eco-card">
+          <div>
+            <div class="eco-top">
+              <span class="eco-title">SiTa</span>
+              <span class="eco-ver">v1.6.0</span>
+            </div>
+            <p class="eco-desc">Streamlined task, workflow, and operational tracking web application.</p>
+          </div>
+          <a class="eco-link" href="https://reginaldcoronado.github.io/sita/" target="_blank" rel="noopener noreferrer">Launch SiTa v1.6.0 &rarr;</a>
+        </div>
+
+        <div class="eco-card">
+          <div>
+            <div class="eco-top">
+              <span class="eco-title">Ofis DeskPal</span>
+              <span class="eco-ver">v1.0.0</span>
+            </div>
+            <p class="eco-desc">Service desk productivity companion for rapid ticket triage, notes, and shift workflows.</p>
+          </div>
+          <a class="eco-link" href="https://reginaldcoronado.github.io/ofis-deskpal/" target="_blank" rel="noopener noreferrer">Launch Ofis DeskPal v1.0.0 &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Core Technical &amp; Leadership Competencies</h2>
+      <div class="competency-group">
+        <div class="competency-label">Service Desk &amp; Enterprise ITSM</div>
+        <div class="skills-grid">
+          <span class="skill-tag">Complex Incident Management</span>
+          <span class="skill-tag">Root Cause Analysis (RCA)</span>
+          <span class="skill-tag">SLA &amp; Escalation Management</span>
+          <span class="skill-tag">Knowledge Base &amp; Workarounds</span>
+          <span class="skill-tag">24x7x365 Remote Desktop Support</span>
+          <span class="skill-tag">IDM / IAM Compliance</span>
+        </div>
+      </div>
+      <div class="competency-group">
+        <div class="competency-label">Enterprise POS, Databases &amp; Software Development</div>
+        <div class="skills-grid">
+          <span class="skill-tag">McDonald&apos;s Ops Tech (NewPOS, eRestaurant, ISP, RFM, Aux)</span>
+          <span class="skill-tag">Database Repair &amp; Record Restoration</span>
+          <span class="skill-tag">Executable Replacement</span>
+          <span class="skill-tag">Shell, Perl &amp; Visual Basic</span>
+          <span class="skill-tag">HTML5, CSS3, CMS &amp; SEO</span>
+          <span class="skill-tag">MS Access, Project &amp; MIS Design</span>
+        </div>
+      </div>
+      <div class="competency-group">
+        <div class="competency-label">Networking, Telecom &amp; Carrier Hardware</div>
+        <div class="skills-grid">
+          <span class="skill-tag">Broadband &amp; Ethernet Circuit Provisioning</span>
+          <span class="skill-tag">DS3 / OCN / SONET / WAVE</span>
+          <span class="skill-tag">WiFi &amp; VoIP Provisioning</span>
+          <span class="skill-tag">Logical Cross-Connects</span>
+          <span class="skill-tag">Cisco &amp; Juniper</span>
+          <span class="skill-tag">Nortel / Alcatel-Lucent / Fujitsu</span>
+          <span class="skill-tag">Motorola &amp; Linksys</span>
+          <span class="skill-tag">Windows OS &amp; Active Directory</span>
+        </div>
+      </div>
+      <div class="competency-group">
+        <div class="competency-label">Operations, Project Management &amp; Business Leadership</div>
+        <div class="skills-grid">
+          <span class="skill-tag">Project &amp; Account Management</span>
+          <span class="skill-tag">Team Training &amp; Supervision</span>
+          <span class="skill-tag">Complex Negotiation &amp; Protocols</span>
+          <span class="skill-tag">Strategic Partnership Building</span>
+          <span class="skill-tag">Forecasting &amp; Market Analytics</span>
+          <span class="skill-tag">Regulatory Compliance &amp; Billing</span>
         </div>
       </div>
     </section>
@@ -376,110 +370,215 @@
 
       <div class="job">
         <div class="job-header">
-          <span>Service Desk Analyst &mdash; Enterprise Operations</span>
-          <span class="job-dates">2026 &ndash; Present</span>
+          <span>Service Desk Analyst / Senior Technical Helpdesk Analyst (L2 Operations Tech)</span>
+          <span class="job-date">May 20, 2019 &ndash; Present</span>
         </div>
-        <div class="job-company">Unisys</div>
+        <div class="job-company">Unisys | Concentrix | WebHelp | Atos (Supporting McDonald&apos;s Operations Technology) &bull; Unisys (2026&ndash;Present); Atos&ndash;WebHelp&ndash;Concentrix (2019&ndash;2026)</div>
         <ul>
-          <li>Manage, triage, and resolve high-priority enterprise incidents across global 24x7 service desk operations within strict SLA targets.</li>
-          <li>Execute remote diagnostics, Active Directory account/access troubleshooting, and first-contact resolution procedures to minimize end-user downtime.</li>
-          <li>Coordinate escalations across Tier 2/3 infrastructure and application engineering teams with structured root cause documentation.</li>
+          <li>Deliver 24x7x365 Tier 1/Tier 2 enterprise technical support via phone, chat, and email for global service desk operations, McDonald&apos;s Store-Level Managers, and Operations Technology Professionals.</li>
+          <li>Diagnose and resolve critical restaurant and POS software incidents across ISP, NewPOS, eRestaurant, RFM, and Aux environments within strict SLA targets.</li>
+          <li>Perform backend recovery procedures including repairing corrupt databases, replacing missing database records, and swapping corrupt or incorrect executables.</li>
+          <li>Author technical workaround procedures, custom scripts, and knowledge management documentation to resolve recurring L1/L2 incidents and reduce ticket escalation volume.</li>
+          <li>Provide dedicated technical support and troubleshooting feedback for Special Venue, Tech Seed Store, and Concept Implementation product rollouts.</li>
+          <li>Isolate hardware vs. software root causes and coordinate directly with third-party hardware vendors, corporate teams, and Tier 2/3 engineering groups for end-to-end resolution.</li>
         </ul>
       </div>
 
       <div class="job">
         <div class="job-header">
-          <span>Helpdesk Technician / L2 Store &amp; Operations Technology Support</span>
-          <span class="job-dates">2019 &ndash; 2026</span>
+          <span>Tier II Technical Support / Network Engineer (WiFi &amp; VoIP)</span>
+          <span class="job-date">September 29, 2014 &ndash; May 2019</span>
         </div>
-        <div class="job-company">Atos &bull; WebHelp &bull; Concentrix (McDonald&rsquo;s Enterprise Store Technology)</div>
+        <div class="job-company">Comcast (Western New England / Greater Boston Region) &mdash; via West Contact Services (Alorica)</div>
         <ul>
-          <li>Delivered L1/L2 remote technical resolution for point-of-sale (POS) terminals, kitchen production systems, back-office servers, and eRestaurant platforms.</li>
-          <li>Performed remote database integrity checks, service restarts, network/VPN troubleshooting, and security credential resets across multi-unit retail environments.</li>
-          <li>Authored knowledge base runbooks and mentored frontline agents on complex incident triage and SLA compliance.</li>
+          <li>Provided Level II technical support, provisioning, and service activation for high-speed broadband Internet and Voice over IP (VoIP) across commercial/enterprise and residential accounts in the Western New England and Greater Boston markets.</li>
+          <li>Configured, diagnosed, and resolved local area network (LAN), wireless (WiFi), and gateway connectivity issues across Cisco, Motorola, and Linksys networking equipment.</li>
+          <li>Served as an escalation point for complex multi-tier connectivity and voice quality incidents, ensuring rapid first-contact resolution and customer retention.</li>
         </ul>
       </div>
 
       <div class="job">
         <div class="job-header">
-          <span>Tier II WiFi &amp; VoIP Technical Support Specialist</span>
-          <span class="job-dates">2014 &ndash; 2019</span>
+          <span>Broadband and Ethernet Network Engineer II / Technical Service Professional (SME)</span>
+          <span class="job-date">November 2011 &ndash; September 2014</span>
         </div>
-        <div class="job-company">West Contact Services (Comcast Enterprise &amp; Residential Broadband)</div>
+        <div class="job-company">Verizon (Circuit Test and Install Group) &mdash; via Sykes Asia, Inc.</div>
         <ul>
-          <li>Diagnosed advanced wireless gateway, RF interference, DNS/DHCP, and SIP/VoIP provisioning faults for high-volume broadband subscribers.</li>
-          <li>Isolated last-mile DOCSIS signal degradation from customer-premises equipment (CPE) issues to reduce unnecessary field truck rolls.</li>
+          <li>Engineered, tested, and provisioned local and long-distance broadband and Ethernet circuits across telecom transport standards including Ethernet, DS3, OCN, and SONET/WAVE.</li>
+          <li>Remotely accessed and configured multi-vendor carrier network elements (Cisco, Juniper, Nortel, Alcatel-Lucent, Fujitsu) to build logical cross-connects and verify circuit integrity.</li>
+          <li>Served as Subject Matter Expert (SME) for local and center production teams on network maintenance, administration, and complex circuit troubleshooting.</li>
+          <li>Coordinated live testing and turn-up bridge calls with offshore engineering teams and Local Exchange Carrier (LEC) field technicians.</li>
+          <li>Maintained real-time order-in-flight tracking in Verizon databases and managed team/center performance metric reporting via databases and spreadsheets.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Complete Pre-2011 Management, Operations &amp; Public Service Career (1991 &ndash; 2013)</h2>
+
+      <div class="job">
+        <div class="job-header">
+          <span>Elected Barangay Councilor (Public Governance &amp; Infrastructure)</span>
+          <span class="job-date">October 13, 2010 &ndash; October 28, 2013</span>
+        </div>
+        <div class="job-company">Barangay San Roque, Alaminos, Laguna</div>
+        <ul>
+          <li>Chaired the <strong>Bids &amp; Awards Committee</strong> and <strong>Environment &amp; Agriculture Committee</strong>; served as Vice-Chairperson of the <strong>Ways &amp; Means Committee</strong> and <strong>Barangay Disaster Risk Reduction Management Committee (BDRRMC)</strong>.</li>
         </ul>
       </div>
 
       <div class="job">
         <div class="job-header">
-          <span>Broadband &amp; Ethernet Network Engineer II</span>
-          <span class="job-dates">Nov 2011 &ndash; 2014</span>
+          <span>Entrepreneur &amp; MIS Systems Designer</span>
+          <span class="job-date">March 2007 &ndash; November 2010</span>
         </div>
-        <div class="job-company">Sykes Asia (Verizon Enterprise Network Operations)</div>
+        <div class="job-company">Viper Enterprises &bull; Alaminos, Laguna</div>
         <ul>
-          <li>Provisioned, tested, and troubleshot enterprise Ethernet, T1/DS3, and SONET circuits across Cisco and Juniper core/edge platforms.</li>
-          <li>Led live offshore technical bridge calls with field technicians, local exchange carriers (LECs), and enterprise NOC engineers to clear circuit outages.</li>
+          <li>Directed sales, marketing, and human resources for a construction materials enterprise; designed and implemented custom Management Information System (MIS) forms for merchandising, supply/warehousing, and credit &amp; collection.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <span>Business Associate / Logistics Coordinator</span>
+          <span class="job-date">February 2006 &ndash; March 2007</span>
+        </div>
+        <div class="job-company">Haggith Enterprises (Trucking &amp; Bulk Hauling Logistics) &bull; Para&ntilde;aque City</div>
+        <ul>
+          <li>Coordinated fleet dispatching and bulk-hauling logistics schedules across commercial contracting partners.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <span>Facility Manager (Healthcare Operations &amp; Compliance)</span>
+          <span class="job-date">September 2005 &ndash; February 2007</span>
+        </div>
+        <div class="job-company">Archiaga Group Residential Care Home Facility &bull; San Jose, California, USA</div>
+        <ul>
+          <li>Directed multi-site daily operations, facility maintenance, accounts payable/receivable, invoicing, insurance billing, and budgeting.</li>
+          <li>Prepared complex regulatory compliance reports for managed care organizations and insurance carriers under strict deadlines, translated medical care concepts for families, managed ~60 weekly patient appointments, and supervised 8 medical receptionist interns.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <span>Farm Manager &amp; Assistant Operations Manager</span>
+          <span class="job-date">March 2000 &ndash; August 2005</span>
+        </div>
+        <div class="job-company">Rothelco Enterprises (Agricultural Operations &amp; Commercial Trucking) &bull; Alaminos, Laguna &amp; Para&ntilde;aque City</div>
+        <ul>
+          <li><strong>Farm Manager (Oct 2002 &ndash; Aug 2005):</strong> Supervised agricultural and poultry farm operations, R&amp;D program planning, and field personnel.</li>
+          <li><strong>Assistant Operations Manager (Mar 2000 &ndash; Sep 2002):</strong> Constructed custom programs and system forms for credit/collection, merchandising, logistics dispatching, and wage/salary vouchers; prepared credit/collection statements and coordinated contracting logistics.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <span>Sales &amp; Marketing Manager</span>
+          <span class="job-date">January 1997 &ndash; February 2000</span>
+        </div>
+        <div class="job-company">Novaline Inc. &bull; Mandaluyong City</div>
+        <ul>
+          <li>Led the Business Development division (managing three division managers) and formulated national launch strategies for international appliance and cabinetry brands:</li>
+          <li><strong>Whirlpool Kitchen Appliances (USA):</strong> Directed national retail redistribution strategies across SM Appliances, Electrolux Inc., Automatic Center, and Conpinco Group.</li>
+          <li><strong>Morris Kitchen Appliances (Italy):</strong> Planned and executed the official Philippine launch at the World Trade Center, Roxas Blvd. (December 1998).</li>
+          <li><strong>Knobby Modular Kitchen Cabinets (Australia):</strong> Secured commercial adoption across the Subic Free Port hotel chain.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <span>Assistant Marketing Manager (Corporate &amp; Government Industrial Accounts)</span>
+          <span class="job-date">January 1995 &ndash; April 1996</span>
+        </div>
+        <div class="job-company">CONMARK (Phil.) Inc. &bull; Diliman, Quezon City</div>
+        <ul>
+          <li>Key account lead instrumental in securing <strong>DMCI Consunji Phil.&apos;s 15-year Philippine Air Force C-130 cargo aircraft maintenance contract</strong> and <strong>William Golangco Construction&apos;s Fairview/Tandang Sora Flyover project</strong>.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <span>Section Manager &amp; Licensed Forex / Commodities Trader <span class="badge-inline">Working Student &bull; UP Diliman</span></span>
+          <span class="job-date">November 1993 &ndash; December 1994</span>
+        </div>
+        <div class="job-company">Eastern Vanguard Futures &amp; Commodities Merchant Inc. &bull; Makati City</div>
+        <ul>
+          <li>Completed certified Philippine Stock Exchange (PSE) licensure training as a Forex &amp; Commodities Trader while completing undergraduate studies at UP Diliman; analyzed global market conditions to build sales and marketing strategies for business development executives.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <span>HRD Assistant &amp; Real Estate Account Executive <span class="badge-inline">Working Student &bull; UP Diliman</span></span>
+          <span class="job-date">July 1991 &ndash; September 1993</span>
+        </div>
+        <div class="job-company">PILVIC Contractors (Mar &ndash; Sep 1993) &amp; Dragon Estate Development Corp. (Jul 1991 &ndash; Jan 1993) &bull; Caloocan City</div>
+        <ul>
+          <li>Facilitated corporate orientation and sales training programs for office and sales personnel at PILVIC Contractors while attending classes at UP Diliman.</li>
+          <li>Consistent top sales quota achiever as a working student at Dragon Estate Development Corp., closing <strong>150 fully paid and turned-over real estate properties</strong> across MOLDEX Realty&apos;s Metro Gate and Heritage developments.</li>
         </ul>
       </div>
     </section>
 
     <section>
-      <h2>Featured Technical Systems &amp; Portfolio Ecosystem</h2>
-      <div class="comp-grid">
-        <div class="eco-card">
-          <h3>Portfolio Hub &amp; CORONA CUT STUDIO</h3>
-          <p>Interactive technical showcase featuring Corona Cut Edit Bay (v13) and Scene Vault (v1.1.0) built with zero-dependency HTML5/JS.</p>
-          <a href="https://reginaldcoronado.github.io" target="_blank" rel="noopener noreferrer">Visit reginaldcoronado.github.io &nearr;</a>
-        </div>
-        <div class="eco-card">
-          <h3>Studio Active Directory &amp; RBAC Lab</h3>
-          <p>Browser-based enterprise IAM simulator modeling OUs, AGDLP security groups, RFC 2849 LDIF objects, and RBAC permission matrices.</p>
-          <a href="https://reginaldcoronado.github.io/active-directory.html" target="_blank" rel="noopener noreferrer">Launch Studio AD &amp; RBAC &nearr;</a>
-        </div>
-        <div class="eco-card">
-          <h3>Corona Forge Standalone Suite</h3>
-          <p>Decoupled video production pipeline, beat-sheet generator, and Edit Sprint tracker with JSON backup/restore.</p>
-          <a href="https://github.com/reginaldcoronado/corona-forge" target="_blank" rel="noopener noreferrer">View corona-forge Repository &nearr;</a>
-        </div>
-      </div>
-    </section>
-
-    <section>
-      <h2>Earlier Management &amp; Leadership Foundation (1991 &ndash; 2013)</h2>
-      <ul>
-        <li><strong>Public Governance &amp; Community Operations (2010 &ndash; 2013):</strong> Served as elected <em>Barangay Councilor</em>, leading local infrastructure initiatives, budget oversight, and constituent service programs.</li>
-        <li><strong>Healthcare Facility &amp; Operations Management (California, USA):</strong> Managed residential care facility operations, state regulatory compliance, staff scheduling, and vendor logistics.</li>
-        <li><strong>Entrepreneurship &amp; Corporate Sales/Marketing:</strong> Directed business operations, client account growth, and supply logistics as Business Owner and Sales &amp; Marketing Manager.</li>
-      </ul>
-    </section>
-
-    <section>
-      <h2>Education &amp; Certifications</h2>
+      <h2>Complete Education, Technical Training &amp; Certifications</h2>
       <div class="two-col">
         <div>
-          <ul>
-            <li><strong>University of the Philippines Diliman</strong> &mdash; Academic Studies</li>
-            <li><strong>Philippine School of Business Administration (PSBA)</strong> &mdash; Business Administration</li>
-          </ul>
+          <div class="col-heading">Academic Degrees, Licensure &amp; Healthcare Credentials</div>
+          <div class="edu-item">
+            <div class="edu-title">Bachelor of Science in Business Administration</div>
+            <div class="edu-meta">Majors in Marketing &amp; Management &bull; Philippine School of Business Administration (PSBA), Aurora Blvd., Cubao, Quezon City (1996 &ndash; 2002)</div>
+            <div class="edu-detail">Completed concurrently with full-time marketing and management leadership roles. Alumni Member: Benjamin P. Paulino Scholars &amp; Junior Marketing Practitioners (PSBA Q.C.).</div>
+          </div>
+          <div class="edu-item">
+            <div class="edu-title">Bachelor of Arts in Anthropology <span class="badge-inline">Working Student</span></div>
+            <div class="edu-meta">Major in Cultural Studies &bull; University of the Philippines (UP) Diliman, Quezon City (1991 &ndash; 1995)</div>
+            <div class="edu-detail">Self-supporting working student throughout undergraduate studies while serving in full-time real estate sales, HR training, and PSE-licensed financial trading roles. Member/Alumni: U.P. Diliman Anthropological Society, U.P. Diliman Mountaineers, and Kappa Epsilon Fraternity (College of Law).</div>
+          </div>
+          <div class="edu-item">
+            <div class="edu-title">Certified Licensed Forex &amp; Commodities Trader</div>
+            <div class="edu-meta">Philippine Stock Exchange / Eastern Vanguard Futures &amp; Commodities Merchant Inc., Makati City (1993 &ndash; 1994)</div>
+          </div>
+          <div class="edu-item">
+            <div class="edu-title">Direct Support Professional (Years 1 &amp; 2) &amp; Basic First Aid Certifications</div>
+            <div class="edu-meta">California Dept. of Education / Dept. of Developmental Services &amp; American Safety and Health Institute, North Santa Clara County, CA, USA</div>
+            <div class="edu-detail">
+              Basic First Aid for the Community and Workplace (Oct 9, 2005) &bull; Direct Support Professional Year 1 (Nov 1, 2005) &bull; Direct Support Professional Year 2 (Jan 19, 2006).
+            </div>
+          </div>
         </div>
+
         <div>
-          <ul>
-            <li><strong>CCNA Boot Camp Training</strong> &mdash; Cisco Routing &amp; Switching</li>
-            <li><strong>Atos IDM AIMS Awareness</strong> &mdash; Identity &amp; Access Security</li>
-            <li><strong>California Direct Support Professional (DSP)</strong> &mdash; Certified</li>
-          </ul>
+          <div class="col-heading">IT, Networking &amp; Software Development Training</div>
+          <div class="edu-item">
+            <div class="edu-title">IDM AIMS Awareness Certification</div>
+            <div class="edu-meta">Atos (Completed June 24, 2020)</div>
+            <div class="edu-detail">Enterprise Identity &amp; Access Management (IAM) security, access governance, and compliance certification.</div>
+          </div>
+          <div class="edu-item">
+            <div class="edu-title">Cisco Certified Network Administrator (CCNA) Boot Camp</div>
+            <div class="edu-meta">Experts Academy Prime I.T. Services, Legazpi Village, Makati City (Jan &ndash; Feb 2014)</div>
+            <div class="edu-detail">Intensive routing, switching, subnetting, and Cisco IOS network engineering lab training.</div>
+          </div>
+          <div class="edu-item">
+            <div class="edu-title">Web Design, CMS, SEO &amp; Programming Training (Visual Basic, HTML, MS Access/Project)</div>
+            <div class="edu-meta">Informatics Computer Institute, 2nd Flr., SM Fairview, Quezon City (Sept &ndash; Nov 1999)</div>
+            <div class="edu-detail">
+              <strong>Software &amp; Database Module (Sept 3&ndash;31, 1999):</strong> Program Logic Formulation, Visual Basic Programming, MS Access, MS Project, MS Office (Word, Excel, PowerPoint), and Windows OS.<br />
+              <strong>Web &amp; Digital Media Module (Oct 7 &ndash; Nov 14, 1999):</strong> HTML/Web Page Design, Content Management Systems (CMS), Search Engine Optimization (SEO), Web Trends, Adobe Photoshop, and ImageReady.
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
     <footer>
-      <span>&copy; 2026 Reginald G. Coronado</span>
+      <span>&copy; 2026 Reginald G. Coronado &bull; Release v2.3.1 (Consolidated Edition)</span>
       <span>
-        Ecosystem:
-        <a href="https://utoystvmagz.github.io" target="_blank" rel="noopener noreferrer">UtoysTvmagz Media &amp; Gear Hub</a> &bull;
-        <a href="https://reginaldcoronado.github.io" target="_blank" rel="noopener noreferrer">Corona Cut Studio</a>
+        Canonical Hub: <a href="https://reginaldcoronado.github.io/" target="_blank" rel="noopener noreferrer">reginaldcoronado.github.io</a> &bull;
+        Cloudflare Mirror: <a href="https://reginaldcoronado-it-github-io.pages.dev/" target="_blank" rel="noopener noreferrer">reginaldcoronado-it-github-io.pages.dev</a>
       </span>
     </footer>
   </div>
